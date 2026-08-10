@@ -9,7 +9,7 @@ def process_tickets():
     total_cost = 0
     ticket_count = 0
     
-    print("Welcome to the Ticket System")
+    print("Welcome to the Ticket System") 
     print("Enter ticket price (type -1 to stop):")
     
     # ERROR 1 (Syntax / Input): Missing type casting or prompt structure
@@ -20,7 +20,7 @@ def process_tickets():
         
         # ERROR 3 (Runtime / Type Error): Trying to perform arithmetic on a string input type
         total_cost = total_cost + price
-        ticket_count = ticket_count + 1
+        ticket_count = ticket_count + 2
         
         price = float(input("Enter next price: "))
 
